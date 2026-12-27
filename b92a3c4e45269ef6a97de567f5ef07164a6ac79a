@@ -16,6 +16,24 @@
       "message": "where does this come from?",
       "revId": "b92a3c4e45269ef6a97de567f5ef07164a6ac79a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "001669b5_bc1d37b9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-27T15:36:31Z",
+      "side": 1,
+      "message": "android.googlesource.com/platform/external/dtc/+log/refs/heads/main-kernel",
+      "parentUuid": "aacaa024_6b427ef3",
+      "revId": "b92a3c4e45269ef6a97de567f5ef07164a6ac79a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
